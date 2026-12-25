@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b13">
+  <title>A little surprise for Harshitha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><div id="stars"></div><div id="fireflies"></div></div>
+  <main>
+    <section class="lock-screen screen active" id="lockScreen">
+      <div class="lock-card">
+        <div class="eyebrow">A PRIVATE LITTLE SURPRISE</div>
+        <div class="heart-orbit" id="heartOrbit" role="button" tabindex="0" aria-label="Open the surprise">
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+          <span class="heart">♥</span><span class="spark s1">✦</span><span class="spark s2">✧</span>
+        </div>
+        <h1>Something lovely<br><em>is waiting for you.</em></h1>
+        <p class="muted">A little garden, a few memories, and a whole lot of wishes.</p>
+        <button class="primary-btn" id="openSurprise">Open your surprise <span>↗</span></button>
+        <div class="tiny-lock"> <span>✧</span> JUST FOR HARSHITHA <span>✧</span></div>
+      </div>
+    </section>
+
+    <section class="pass-screen screen" id="passScreen">
+      <div class="pass-wrap">
+        <button class="back-btn" id="backToLock">← Back</button>
+        <div class="photo-key" id="photoKey" role="button" tabindex="0" aria-label="Tap photo to reveal passcode entry">
+          <img src="/photos/harshitha-1.jpg" alt="A photo of Harshitha">
+          <div class="photo-shimmer"></div>
+          <div class="photo-hint"><span>♡</span> Tap your picture to unlock the next little surprise</div>
+        </div>
+        <div class="pass-copy">
+          <div class="eyebrow">A MEMORY IS THE KEY</div>
+          <h2>For you, <em>Harshitha.</em></h2>
+          <p class="muted">Tap the photograph, then enter the secret four-digit code.</p>
+          <div class="pin-dots" aria-label="Passcode digits"><i></i><i></i><i></i><i></i></div>
+          <div class="keypad" id="keypad" hidden>
+            <button data-digit="1">1</button><button data-digit="2">2</button><button data-digit="3">3</button>
+            <button data-digit="4">4</button><button data-digit="5">5</button><button data-digit="6">6</button>
+            <button data-digit="7">7</button><button data-digit="8">8</button><button data-digit="9">9</button>
+            <button class="key-muted" data-action="clear">Clear</button><button data-digit="0">0</button><button class="key-muted" data-action="back">⌫</button>
+          </div>
+          <p class="error" id="errorMsg" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="birthday-screen screen" id="birthdayScreen">
+      <div class="birthday-top">
+        <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+        <h1>Happy Birthday,<br><em>Harshitha!</em></h1>
+        <p class="birthday-sub">May your world always feel this magical.</p>
+        <div class="photo-strip">
+          <figure class="photo-main"><img src="/photos/harshitha-2.jpg" alt="Harshitha in a purple saree"><figcaption>A little moment, beautifully you.</figcaption></figure>
+          <figure><img src="/photos/harshitha-3.jpg" alt="Harshitha smiling"><figcaption>Keep that smile.</figcaption></figure>
+          <figure><img src="/photos/harshitha-4.jpg" alt="Harshitha outdoors"><figcaption>Keep blooming.</figcaption></figure>
+        </div>
+      </div>
+      <div class="garden-scene">
+        <div class="garden-heading"><span>✧ A GARDEN MADE OF WISHES ✧</span><h2>Make a wish, Harshitha.</h2><p>Tonight, every little light is shining for you.</p></div>
+        <div class="garden">
+          <div class="moon"></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="fairy-string"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+          <div class="flower-field" id="flowerField"></div>
+          <div class="cake-area">
+            <div class="cake-glow"></div>
+            <div class="cake">
+              <div class="candle c1"><i></i></div><div class="candle c2"><i></i></div><div class="candle c3"><i></i></div>
+              <div class="cake-top"><span class="berry">●</span><span class="berry">●</span><span class="berry">●</span><span class="cream-dot"></span></div>
+              <div class="cake-tier tier-top"><span class="icing-drip"></span><span class="cake-script">Happy Birthday</span></div>
+              <div class="cake-tier tier-bottom"><span class="icing-drip"></span><span class="cake-pearls">✦　✧　✦　✧　✦</span></div>
+              <div class="cake-plate"></div>
+            </div>
+          </div>
+          <div class="butterfly butterfly-a">🦋</div><div class="butterfly butterfly-b">🦋</div>
+          <div class="garden-caption">A little more magic. A little more joy. A whole year of beautiful things.</div>
+        </div>
+        <button class="primary-btn celebrate-btn" id="celebrateBtn">Make it sparkle ✨</button>
+      </div>
+      <div class="wish-card">
+        <div class="wish-flower">✿</div>
+        <div class="eyebrow">A WISH FOR YOU</div>
+        <h2>Dear Harshitha,</h2>
+        <p>May the coming year bring you gentle mornings, unexpected happiness, kind people, big dreams, and countless reasons to smile. Keep being your lovely, wonderful self. You deserve all the good things life has to offer.</p>
+        <div class="signature">With warmest wishes <span>♡</span></div>
+        <button class="text-btn" id="restartBtn">↺ Replay the surprise</button>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/birthday.js" defer></script>
+</body>
+</html>
